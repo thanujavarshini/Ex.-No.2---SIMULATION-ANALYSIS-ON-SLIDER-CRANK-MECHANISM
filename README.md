@@ -25,8 +25,9 @@
 ###  4.simulation is done using virtual lab software
 
 ## Output
-<img width="1143" height="792" alt="Screenshot 2026-12-05 153819" src="https://github.com/user-attachments/assets/fc525afe-20b4-43ed-bfed-73259b23b669" />
-<img width="1152" height="811" alt="Screenshot 2026-12-05 153758" src="https://github.com/user-attachments/assets/7998587c-d0aa-4e5f-b3ad-c4da34d6b118" />
+<img width="1152" height="811" alt="Screenshot 2026-12-05 153758" src="https://github.com/user-attachments/assets/559aed48-ba6d-49dc-a41a-eb2950bd3504" />
+<img width="1143" height="792" alt="Screenshot 2026-12-05 153819" src="https://github.com/user-attachments/assets/4f5ced3a-d2fa-488f-9a30-0bd523f4f3b5" />
+
 
 
 ### Name:
